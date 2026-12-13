@@ -1,0 +1,10 @@
+.deps/
+__pycache__/
+*.zip
+disasm/**
+!disasm/README.md
+!disasm/333/
+!disasm/333/engines/
+!disasm/333/engines/README.md
+!disasm/333/songs/
+!disasm/333/songs/loops.tsv
